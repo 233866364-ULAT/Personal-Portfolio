@@ -1,0 +1,106 @@
+body {
+    font-family:'Courier New', Courier, monospace;
+    margin: 0; padding: 0;
+    color: #11120D;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #D8CFBC;
+}
+header .logo {
+    font-weight: bold;
+    font-size: 1.5em;
+}
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #11120D;
+    font-weight: bold;
+}
+.home {
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    gap: 40px;
+}
+.home-text {
+    flex: 1;
+    font-size: 100;
+}
+.home-text h1, .home-text h2 {
+    margin: 10px 0;
+}
+img {
+    width: 300px;
+    aspect-ratio: 4 / 3; 
+    object-fit: cover;  
+    border-radius: 8px;
+    object-position: right;
+}
+.about-me {
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    gap: 40px;
+    background: #D8CFBC;
+}
+.section-title {
+    font-weight: bold;
+    font-size: 1.4em;
+    margin-bottom: 20px;
+}
+.skills {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background: #f0f0f0;
+}
+.skill-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.skill-box {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    min-width: 120px;
+    text-align: center;
+}
+.contact {
+    display: flex;
+    padding: 40px;
+    gap: 40px;
+    background-color: #D8CFBC;
+}
+.contact-info {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+footer {
+    padding: 20px;
+    color: black;
+    text-align: center;
+}
+@media (max-width: 768px) {
+    nav ul {
+        float: none;
+        text-align: center;
+    }
+    
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+    
+    .skills-grid, .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
